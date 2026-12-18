@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "772144700453",
+    "project_id": "arkaza-app",
+    "storage_bucket": "arkaza-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772144700453:android:0734e37029a39fb26173cc",
+        "android_client_info": {
+          "package_name": "com.example.arkaza_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVKUgPr2JIvsx_JNsXQGy2rUIVH263_04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
